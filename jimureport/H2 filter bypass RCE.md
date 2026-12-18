@@ -1,5 +1,9 @@
 # H2 filter bypass RCE
 
+## 版本
+
+latest(2.5.6.1)，需要开启h2依赖
+
 ## 漏洞原理
 
 漏洞启发源于dataease的一个漏洞通报
